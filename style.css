@@ -1,0 +1,22 @@
+:root {
+    --bg-dark: #060913;
+    --card-bg: rgba(15, 23, 42, 0.85);
+    --border-glass: rgba(255, 255, 255, 0.14);
+    --cyan: #00f5d4;
+    --blue: #00bbf9;
+    --purple: #9b5de5;
+    --gold: #fee440;
+    --text-main: #f8fafc;
+    --text-sub: #cbd5e1;
+}
+
+body {
+    font-family: 'Cairo', sans-serif !important;
+    background-color: var(--bg-dark) !important;
+    background-image:
+        radial-gradient(circle at 12% 15%, rgba(155, 93, 229, 0.28) 0%, transparent 45%),
+        radial-gradient(circle at 88% 20%, rgba(0, 187, 249, 0.25) 0%, transparent 45%),
+        radial-gradient(circle at 50% 90%, rgba(0, 245, 212, 0.18) 0%, transparent 50%) !important;
+    color: var(--text-main) !important;
+    min-height: 100vh;
+}
